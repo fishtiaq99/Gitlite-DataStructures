@@ -1,0 +1,87 @@
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+build/
+x64/
+x86/
+Debug/
+Release/
+*.ilk
+*.meta
+*.obj
+*.pch
+*.pdb
+*.ipdb
+*.iobj
+*.ipdb
+*.idb
+*.exp
+
+# Visual C++ auto-generated files
+*.o
+*.out
+*.exe
+*.dll
+*.lib
+*.log
+
+# CMake (if used alongside)
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Visual Studio Code workspace settings (if also using VSCode)
+.vscode/
+*.code-workspace
+
+# IntelliSense database
+*.VC.db
+*.VC.opendb
+
+# Generated coverage / profiling
+*.coverage
+*.coveragexml
+*.prof
+*.psess
+*.vsp
+*.vspx
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# Backup / swap
+*.bak
+*.old
+*.orig
+*~ 
+*.swp
+
+# OS-specific
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Persistent node files or other generated data you don't want versioned
+node_files/          # adjust/remove if these should be tracked
+
+# Environment / local config
+.env
+*.local
+
+# Optional: NuGet packages (if any)
+packages/
+*.nupkg
